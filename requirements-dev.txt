@@ -29,7 +29,7 @@ markdown-it-py==4.0.0
 markupsafe==3.0.3
 mdurl==0.1.2
 more-itertools==10.8.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x'
-mypy==1.19.0
+mypy==1.19.1
 mypy-extensions==1.1.0
 nh3==0.3.2
 nodeenv==1.9.1

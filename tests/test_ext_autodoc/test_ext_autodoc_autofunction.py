@@ -6,6 +6,8 @@ source file translated by test_build.
 
 from __future__ import annotations
 
+import time
+
 import pytest
 
 from tests.test_ext_autodoc.autodoc_util import do_autodoc
@@ -123,9 +125,11 @@ def test_singledispatch() -> None:
 
 def test_cfunction() -> None:
     actual = do_autodoc('function', 'time.asctime')
+    assert time.asctime.__doc__ is not None
+    signature = time.asctime.__doc__.splitlines()[0]
     assert actual == [
         '',
-        '.. py:function:: asctime([tuple]) -> string',
+        f'.. py:function:: {signature}',
         '   :module: time',
         '',
         "   Convert a time tuple to a string, e.g. 'Sat Jun 06 16:26:11 1998'.",
