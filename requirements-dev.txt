@@ -1,0 +1,93 @@
+# Pinned dependencies for the contributor environment.
+alabaster==1.0.0
+annotated-types==0.7.0
+babel==2.17.0
+build==1.3.0
+certifi==2025.11.12
+cffi==2.0.0 ; platform_python_implementation != 'PyPy'
+charset-normalizer==3.4.4
+colorama==0.4.6 ; os_name == 'nt' or sys_platform == 'win32'
+cryptography==46.0.3
+cython==3.2.2
+defusedxml==0.7.1
+dnspython==2.8.0
+docutils==0.22.3
+email-validator==2.3.0
+execnet==2.1.2
+id==1.5.0
+idna==3.11
+imagesize==1.4.1
+iniconfig==2.3.0
+jaraco-classes==3.4.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x'
+jaraco-context==6.0.1 ; platform_machine != 'ppc64le' and platform_machine != 's390x'
+jaraco-functools==4.3.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x'
+jeepney==0.9.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x' and sys_platform == 'linux'
+jinja2==3.1.6
+keyring==25.7.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x'
+librt==0.6.3
+markdown-it-py==4.0.0
+markupsafe==3.0.3
+mdurl==0.1.2
+more-itertools==10.8.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x'
+mypy==1.19.0
+mypy-extensions==1.1.0
+nh3==0.3.2
+nodeenv==1.9.1
+packaging==25.0
+pathspec==0.12.1
+platformdirs==4.5.0
+pluggy==1.6.0
+polib==1.2.0
+psutil==7.1.3
+pyasn1==0.6.1
+pycparser==2.23 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
+pydantic==2.12.5
+pydantic-core==2.41.5
+pygments==2.19.2
+pyjwt==2.10.1
+pyopenssl==25.3.0
+pypi-attestations==0.0.28
+pyproject-hooks==1.2.0
+pyrefly==0.44.0
+pyright==1.1.407
+pytest==9.0.1
+pytest-xdist==3.8.0
+pywin32-ctypes==0.2.3 ; platform_machine != 'ppc64le' and platform_machine != 's390x' and sys_platform == 'win32'
+readme-renderer==44.0
+regex==2025.11.3
+requests==2.32.5
+requests-toolbelt==1.0.0
+rfc3161-client==1.0.5
+rfc3986==2.0.0
+rfc8785==0.1.4
+rich==14.2.0
+roman-numerals==3.1.0
+ruff==0.14.7
+secretstorage==3.5.0 ; platform_machine != 'ppc64le' and platform_machine != 's390x' and sys_platform == 'linux'
+securesystemslib==1.3.1
+setuptools==80.9.0
+sigstore==4.1.0
+sigstore-models==0.0.5
+sigstore-rekor-types==0.0.18
+snowballstemmer==3.0.1
+sphinx-lint==1.0.2
+sphinxcontrib-applehelp==2.0.0
+sphinxcontrib-devhelp==2.0.0
+sphinxcontrib-htmlhelp==2.1.0
+sphinxcontrib-jsmath==1.0.1
+sphinxcontrib-qthelp==2.0.0
+sphinxcontrib-serializinghtml==2.0.0
+sphinxcontrib-websupport==2.0.0
+tuf==6.0.0
+twine==6.2.0
+ty==0.0.1a30
+types-colorama==0.4.15.20250801
+types-defusedxml==0.7.0.20250822
+types-docutils==0.22.3.20251115
+types-pillow==10.2.0.20240822
+types-pygments==2.19.0.20251121
+types-requests==2.32.4.20250913
+types-urllib3==1.26.25.14
+typing-extensions==4.15.0
+typing-inspection==0.4.2
+urllib3==2.5.0

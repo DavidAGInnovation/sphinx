@@ -326,6 +326,3 @@ reportUnusedClass = "none"
 reportUnusedFunction = "none"
 reportUnusedImport = "none"
 reportUnusedVariable = "none"
-
-[tool.uv]
-default-groups = "all"

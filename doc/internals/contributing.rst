@@ -93,29 +93,13 @@ These are the basic steps needed to start developing on Sphinx.
       git clone https://github.com/<USERNAME>/sphinx
       cd sphinx
 
-#. Install uv and set up your environment.
-
-   We recommend using :program:`uv` for dependency management.
-   Install it with:
+#. Create a virtual environment and install the development dependencies.
 
    .. code-block:: shell
 
-      python -m pip install -U uv
-
-   Then, set up your environment:
-
-   .. code-block:: shell
-
-       uv sync
-
-   **Alternative:** If you prefer not to use :program:`uv`, you can use
-   :program:`pip`:
-
-   .. code-block:: shell
-
-       python -m venv .venv
-       . .venv/bin/activate
-       python -m pip install -e .
+      python -m venv .venv
+      . .venv/bin/activate
+      python -m pip install -e . -r requirements-dev.txt
 
 #. Create a new working branch. Choose any name you like.
 
@@ -179,9 +163,9 @@ Style and type checks can be run as follows:
 
 .. code-block:: shell
 
-    uv run ruff check
-    uv run ruff format
-    uv run mypy
+    python -m ruff check
+    python -m ruff format
+    python -m mypy
 
 
 Unit tests
@@ -214,18 +198,11 @@ of targets and allows testing against multiple different Python environments:
 
      tox -e py314 tests/test_module.py::test_new_feature
 
-You can also test by installing dependencies in your local environment:
+Run pytest directly from the virtual environment created during setup:
 
-  .. code-block:: shell
+.. code-block:: shell
 
-     uv run pytest
-
-Or with :program:`pip`:
-
-  .. code-block:: shell
-
-     python -m pip install . --group test
-     pytest
+   python -m pytest
 
 To run JavaScript tests, use :program:`npm`:
 
